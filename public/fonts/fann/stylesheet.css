@@ -1,0 +1,216 @@
+@font-face {
+    font-family: 'Fann Grotesque Pro';
+    src: url('FannGrotesquePro-Regular.eot');
+    src: local('Fann Grotesque Pro Regular'), local('FannGrotesquePro-Regular'),
+        url('FannGrotesquePro-Regular.eot?#iefix') format('embedded-opentype'),
+        url('FannGrotesquePro-Regular.woff2') format('woff2'),
+        url('FannGrotesquePro-Regular.woff') format('woff'),
+        url('FannGrotesquePro-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Fann Grotesque Pro';
+    src: url('FannGrotesquePro-LightItalic.eot');
+    src: local('Fann Grotesque Pro Light Italic'), local('FannGrotesquePro-LightItalic'),
+        url('FannGrotesquePro-LightItalic.eot?#iefix') format('embedded-opentype'),
+        url('FannGrotesquePro-LightItalic.woff2') format('woff2'),
+        url('FannGrotesquePro-LightItalic.woff') format('woff'),
+        url('FannGrotesquePro-LightItalic.ttf') format('truetype');
+    font-weight: 300;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Fann Grotesque Pro';
+    src: url('FannGrotesquePro-BoldItalic.eot');
+    src: local('Fann Grotesque Pro Bold Italic'), local('FannGrotesquePro-BoldItalic'),
+        url('FannGrotesquePro-BoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('FannGrotesquePro-BoldItalic.woff2') format('woff2'),
+        url('FannGrotesquePro-BoldItalic.woff') format('woff'),
+        url('FannGrotesquePro-BoldItalic.ttf') format('truetype');
+    font-weight: bold;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Fann Grotesque Pro';
+    src: url('FannGrotesquePro-MediumItalic.eot');
+    src: local('Fann Grotesque Pro Medium Italic'), local('FannGrotesquePro-MediumItalic'),
+        url('FannGrotesquePro-MediumItalic.eot?#iefix') format('embedded-opentype'),
+        url('FannGrotesquePro-MediumItalic.woff2') format('woff2'),
+        url('FannGrotesquePro-MediumItalic.woff') format('woff'),
+        url('FannGrotesquePro-MediumItalic.ttf') format('truetype');
+    font-weight: 500;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Fann Grotesque Pro';
+    src: url('FannGrotesquePro-Medium.eot');
+    src: local('Fann Grotesque Pro Medium'), local('FannGrotesquePro-Medium'),
+        url('FannGrotesquePro-Medium.eot?#iefix') format('embedded-opentype'),
+        url('FannGrotesquePro-Medium.woff2') format('woff2'),
+        url('FannGrotesquePro-Medium.woff') format('woff'),
+        url('FannGrotesquePro-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Fann Grotesque Pro Book';
+    src: url('FannGrotesquePro-Book.eot');
+    src: local('Fann Grotesque Pro Book'), local('FannGrotesquePro-Book'),
+        url('FannGrotesquePro-Book.eot?#iefix') format('embedded-opentype'),
+        url('FannGrotesquePro-Book.woff2') format('woff2'),
+        url('FannGrotesquePro-Book.woff') format('woff'),
+        url('FannGrotesquePro-Book.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Fann Grotesque Pro';
+    src: url('FannGrotesquePro-Light.eot');
+    src: local('Fann Grotesque Pro Light'), local('FannGrotesquePro-Light'),
+        url('FannGrotesquePro-Light.eot?#iefix') format('embedded-opentype'),
+        url('FannGrotesquePro-Light.woff2') format('woff2'),
+        url('FannGrotesquePro-Light.woff') format('woff'),
+        url('FannGrotesquePro-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Fann Grotesque Pro Book';
+    src: url('FannGrotesquePro-BookItalic.eot');
+    src: local('Fann Grotesque Pro Book Italic'), local('FannGrotesquePro-BookItalic'),
+        url('FannGrotesquePro-BookItalic.eot?#iefix') format('embedded-opentype'),
+        url('FannGrotesquePro-BookItalic.woff2') format('woff2'),
+        url('FannGrotesquePro-BookItalic.woff') format('woff'),
+        url('FannGrotesquePro-BookItalic.ttf') format('truetype');
+    font-weight: normal;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Fann Grotesque Pro';
+    src: url('FannGrotesquePro-ExtraLight.eot');
+    src: local('Fann Grotesque Pro ExtraLight'), local('FannGrotesquePro-ExtraLight'),
+        url('FannGrotesquePro-ExtraLight.eot?#iefix') format('embedded-opentype'),
+        url('FannGrotesquePro-ExtraLight.woff2') format('woff2'),
+        url('FannGrotesquePro-ExtraLight.woff') format('woff'),
+        url('FannGrotesquePro-ExtraLight.ttf') format('truetype');
+    font-weight: 200;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Fann Grotesque Pro';
+    src: url('FannGrotesquePro-Black.eot');
+    src: local('Fann Grotesque Pro Black'), local('FannGrotesquePro-Black'),
+        url('FannGrotesquePro-Black.eot?#iefix') format('embedded-opentype'),
+        url('FannGrotesquePro-Black.woff2') format('woff2'),
+        url('FannGrotesquePro-Black.woff') format('woff'),
+        url('FannGrotesquePro-Black.ttf') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Fann Grotesque Pro';
+    src: url('FannGrotesquePro-ExtraLightItalic.eot');
+    src: local('Fann Grotesque Pro ExtraLight Italic'), local('FannGrotesquePro-ExtraLightItalic'),
+        url('FannGrotesquePro-ExtraLightItalic.eot?#iefix') format('embedded-opentype'),
+        url('FannGrotesquePro-ExtraLightItalic.woff2') format('woff2'),
+        url('FannGrotesquePro-ExtraLightItalic.woff') format('woff'),
+        url('FannGrotesquePro-ExtraLightItalic.ttf') format('truetype');
+    font-weight: 200;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Fann Grotesque Pro';
+    src: url('FannGrotesquePro-BlackItalic.eot');
+    src: local('Fann Grotesque Pro Black Italic'), local('FannGrotesquePro-BlackItalic'),
+        url('FannGrotesquePro-BlackItalic.eot?#iefix') format('embedded-opentype'),
+        url('FannGrotesquePro-BlackItalic.woff2') format('woff2'),
+        url('FannGrotesquePro-BlackItalic.woff') format('woff'),
+        url('FannGrotesquePro-BlackItalic.ttf') format('truetype');
+    font-weight: 900;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Fann Grotesque Pro';
+    src: url('FannGrotesquePro-Bold.eot');
+    src: local('Fann Grotesque Pro Bold'), local('FannGrotesquePro-Bold'),
+        url('FannGrotesquePro-Bold.eot?#iefix') format('embedded-opentype'),
+        url('FannGrotesquePro-Bold.woff2') format('woff2'),
+        url('FannGrotesquePro-Bold.woff') format('woff'),
+        url('FannGrotesquePro-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Fann Grotesque Pro';
+    src: url('FannGrotesquePro-Italic.eot');
+    src: local('Fann Grotesque Pro Italic'), local('FannGrotesquePro-Italic'),
+        url('FannGrotesquePro-Italic.eot?#iefix') format('embedded-opentype'),
+        url('FannGrotesquePro-Italic.woff2') format('woff2'),
+        url('FannGrotesquePro-Italic.woff') format('woff'),
+        url('FannGrotesquePro-Italic.ttf') format('truetype');
+    font-weight: normal;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Fann Grotesque Pro';
+    src: url('FannGrotesquePro-SemiBoldItalic.eot');
+    src: local('Fann Grotesque Pro SemiBold Italic'), local('FannGrotesquePro-SemiBoldItalic'),
+        url('FannGrotesquePro-SemiBoldItalic.eot?#iefix') format('embedded-opentype'),
+        url('FannGrotesquePro-SemiBoldItalic.woff2') format('woff2'),
+        url('FannGrotesquePro-SemiBoldItalic.woff') format('woff'),
+        url('FannGrotesquePro-SemiBoldItalic.ttf') format('truetype');
+    font-weight: 600;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Fann Grotesque Pro';
+    src: url('FannGrotesquePro-Thin.eot');
+    src: local('Fann Grotesque Pro Thin'), local('FannGrotesquePro-Thin'),
+        url('FannGrotesquePro-Thin.eot?#iefix') format('embedded-opentype'),
+        url('FannGrotesquePro-Thin.woff2') format('woff2'),
+        url('FannGrotesquePro-Thin.woff') format('woff'),
+        url('FannGrotesquePro-Thin.ttf') format('truetype');
+    font-weight: 100;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Fann Grotesque Pro';
+    src: url('FannGrotesquePro-SemiBold.eot');
+    src: local('Fann Grotesque Pro SemiBold'), local('FannGrotesquePro-SemiBold'),
+        url('FannGrotesquePro-SemiBold.eot?#iefix') format('embedded-opentype'),
+        url('FannGrotesquePro-SemiBold.woff2') format('woff2'),
+        url('FannGrotesquePro-SemiBold.woff') format('woff'),
+        url('FannGrotesquePro-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Fann Grotesque Pro';
+    src: url('FannGrotesquePro-ThinItalic.eot');
+    src: local('Fann Grotesque Pro Thin Italic'), local('FannGrotesquePro-ThinItalic'),
+        url('FannGrotesquePro-ThinItalic.eot?#iefix') format('embedded-opentype'),
+        url('FannGrotesquePro-ThinItalic.woff2') format('woff2'),
+        url('FannGrotesquePro-ThinItalic.woff') format('woff'),
+        url('FannGrotesquePro-ThinItalic.ttf') format('truetype');
+    font-weight: 100;
+    font-style: italic;
+}
+

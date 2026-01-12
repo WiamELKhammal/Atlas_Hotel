@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "image": "prop1.png",
+    "type": "Auberge Residences",
+    "details": "2,715 sq.ft | 3 bed | 3.5 bath",
+    "location": "Residence 19",
+    "price": "$5,850,000"
+  },
+  {
+    "id": 2,
+    "image": "prop2.png",
+    "type": "Auberge Residences",
+    "details": "4,005 sq.ft | 5 bed | 5.5 bath",
+    "location": "Residence 18",
+    "price": "$7,250,000"
+  },
+  {
+    "id": 3,
+    "image": "prop3.png",
+    "type": "Auberge Residences",
+    "details": "3,200 sq.ft | 4 bed | 4 bath",
+    "location": "Residence 12",
+    "price": "$6,100,000"
+  },
+  {
+    "id": 4,
+    "image": "prop2.png",
+    "type": "Auberge Residences",
+    "details": "2,950 sq.ft | 3 bed | 3.5 bath",
+    "location": "Residence 05",
+    "price": "$5,900,000"
+  },
+  {
+    "id": 5,
+    "image": "prop2.png",
+    "type": "Auberge Residences",
+    "details": "4,500 sq.ft | 5 bed | 6 bath",
+    "location": "Residence 22",
+    "price": "$8,200,000"
+  },
+  {
+    "id": 6,
+    "image": "prop2.png",
+    "type": "Auberge Residences",
+    "details": "3,800 sq.ft | 4 bed | 4.5 bath",
+    "location": "Residence 07",
+    "price": "$6,950,000"
+  },
+  {
+    "id": 7,
+    "image": "prop3.png",
+    "type": "Auberge Residences",
+    "details": "2,800 sq.ft | 3 bed | 3 bath",
+    "location": "Residence 14",
+    "price": "$5,750,000"
+  },
+  {
+    "id": 8,
+    "image": "prop5.png",
+    "type": "Auberge Residences",
+    "details": "4,100 sq.ft | 5 bed | 5.5 bath",
+    "location": "Residence 03",
+    "price": "$7,400,000"
+  }
+]
